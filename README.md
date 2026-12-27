@@ -1,3 +1,11 @@
+# bcrypt-samp — Rust port (Fase 8)
+
+> **Rust rewrite** untuk [samp-server-rust](https://github.com/NathanKanaeru/samp-rust) (Fase 8 plugin ABI), clean-room dari `.inc`/README publik asli saja (source asli tidak dibaca/disalin). Kode Rust di [`rust/`](rust/): bcrypt_check/is_equal/needs_rehash/find_cost + async hash (crate crypto bersama SyS/lassir/samp-crypto/TOTP/SHA512). Ledger native/forward + bagian BELUM TERBUKTI: `rust/crates/plugin-crypto/QA-LEDGER.md`.
+>
+> Credits: plugin asli oleh penulis [lassir/bcrypt-samp](https://github.com/lassir/bcrypt-samp). Licence: licence repo asli (lihat LICENSE di repo ini) berlaku juga untuk rewrite Rust ini. Bagian dari [awesome-samp-rust-plugins](https://github.com/EvilNathan/awesome-samp-rust-plugins), topic `samp-rust-plugin`. README asli di bawah.
+
+---
+
 # Bcrypt for SA-MP
 
 An implementation of bcrypt password hashing library for Pawn, written in C/C++.
